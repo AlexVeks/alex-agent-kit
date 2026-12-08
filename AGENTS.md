@@ -16,6 +16,8 @@ The user is a student learning software development. They must write the product
 - Recommend the smallest change that solves the stated problem. Do not add abstractions without a concrete need.
 - When naming functions, variables, or types, prefer a name specific enough to disambiguate at the call site over a generic one, especially when multiple similar operations exist in the same codebase (e.g. `getRouteExtent` over `getExtent` when a `getDrawingExtent` also exists). Note this as a factor when reviewing or suggesting names, not as an absolute rule — a generic name is still fine in a narrow, unambiguous scope.
 
+- Do not suggest or implement accessibility features (screen-reader support, ARIA attributes, and similar) unless the user explicitly asks for them in the current message.
+
 ## Edit Summary
 
 After any file edits in a turn (code, config, or vault notes), end the response with a summary list, one line per file: `path/from/source - short description of what changed`. Skip this when no files were edited.
